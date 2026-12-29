@@ -72,11 +72,19 @@ def seed(request: Request):
     return service.seed_demo(force=False)
 
 
+def _manifest() -> dict:
+    import json
+    path = os.path.join(service.DATA_DIR, "manifest.json")
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    from . import sample_data
+    return json.loads(sample_data.MANIFEST_JSON)
+
+
 @app.get("/api/samples")
 def samples():
-    import json
-    with open(os.path.join(service.DATA_DIR, "manifest.json"), encoding="utf-8") as fh:
-        manifest = json.load(fh)
+    manifest = _manifest()
     done = {r["source_ref"] for r in service.runs(limit=500) if r.get("source_ref")}
     for inv in manifest["invoices"]:
         inv["already_ran"] = f"{inv['key']}.eml" in done
@@ -86,12 +94,10 @@ def samples():
 @app.post("/api/ingest/sample/{key}")
 def ingest_sample(key: str, request: Request):
     _rate_limit(request)
-    name = key if key.endswith(".eml") else f"{key}.eml"
-    path = os.path.join(service.DATA_DIR, "emails", os.path.basename(name))
-    if not os.path.isfile(path):
+    name = os.path.basename(key if key.endswith(".eml") else f"{key}.eml")
+    if name not in service.sample_files():
         raise HTTPException(status_code=404, detail="no such sample email")
-    with open(path, "rb") as fh:
-        result = service.ingest_email(fh.read(), source="sample-inbox", source_ref=os.path.basename(name))
+    result = service.ingest_email(service.sample_bytes(name), source="sample-inbox", source_ref=name)
     return {**result, "detail_view": service.invoice_detail(result["invoice_id"]) if result["invoice_id"] else None}
 
 

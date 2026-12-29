@@ -235,10 +235,25 @@ def _finish(run_id, started, source, source_ref, subject, status, detail, invoic
 # ---------------------------------------------------------------- seeding the demo
 
 def sample_files():
+    """The sample inbox, from disk when it is there and from the packaged copy otherwise."""
     folder = os.path.join(DATA_DIR, "emails")
-    if not os.path.isdir(folder):
-        return []
-    return sorted(f for f in os.listdir(folder) if f.endswith(".eml"))
+    if os.path.isdir(folder):
+        found = sorted(f for f in os.listdir(folder) if f.endswith(".eml"))
+        if found:
+            return found
+    from . import sample_data
+    return sorted(sample_data.EMAILS_B64)
+
+
+def sample_bytes(name: str) -> bytes:
+    """One sample email as bytes, wherever this deployment keeps it."""
+    import base64
+    path = os.path.join(DATA_DIR, "emails", os.path.basename(name))
+    if os.path.isfile(path):
+        with open(path, "rb") as fh:
+            return fh.read()
+    from . import sample_data
+    return base64.b64decode(sample_data.EMAILS_B64[os.path.basename(name)])
 
 
 def seed_demo(force: bool = False) -> dict:
@@ -251,8 +266,7 @@ def seed_demo(force: bool = False) -> dict:
             return {"seeded": False, "reason": "already seeded"}
     results = []
     for name in sample_files():
-        with open(os.path.join(DATA_DIR, "emails", name), "rb") as fh:
-            results.append({"sample": name, **ingest_email(fh.read(), source="sample-inbox", source_ref=name)})
+        results.append({"sample": name, **ingest_email(sample_bytes(name), source="sample-inbox", source_ref=name)})
     with connection() as cur:
         cur.execute("INSERT INTO meta (k, v) VALUES (%s,%s)", ("seeded", now()))
     return {"seeded": True, "count": len(results), "results": results}
