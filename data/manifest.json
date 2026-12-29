@@ -1,0 +1,119 @@
+{
+  "vendors": [
+    {
+      "name": "Nile Office Supplies",
+      "tax_id": "234-567-890",
+      "account_code": "5300"
+    },
+    {
+      "name": "Cairo Tech Distribution",
+      "tax_id": "311-204-778",
+      "account_code": "5100"
+    },
+    {
+      "name": "Delta Packaging",
+      "tax_id": "455-901-233",
+      "account_code": "5200"
+    },
+    {
+      "name": "Gulf Paper",
+      "tax_id": "509-118-402",
+      "account_code": "5300"
+    },
+    {
+      "name": "Sinai Logistics",
+      "tax_id": "620-773-115",
+      "account_code": "5400"
+    }
+  ],
+  "invoices": [
+    {
+      "key": "01-nile-office-clean",
+      "vendor": "Nile Office Supplies",
+      "invoice_no": "NOS-2026-0142",
+      "invoice_date": "2026-12-18",
+      "total": "10,374.00",
+      "vat_rate": 14,
+      "expect": "posted",
+      "subject": "Invoice NOS-2026-0142 from Nile Office Supplies",
+      "sent": "2026-12-18T09:12:00+02:00"
+    },
+    {
+      "key": "02-cairo-tech-clean",
+      "vendor": "Cairo Tech Distribution",
+      "invoice_no": "CTD-4471",
+      "invoice_date": "2026-12-20",
+      "total": "52,554.00",
+      "vat_rate": 14,
+      "expect": "posted",
+      "subject": "Invoice CTD-4471 from Cairo Tech Distribution",
+      "sent": "2026-12-20T11:40:00+02:00"
+    },
+    {
+      "key": "03-delta-packaging-clean",
+      "vendor": "Delta Packaging",
+      "invoice_no": "DP-881",
+      "invoice_date": "2026-12-21",
+      "total": "17,100.00",
+      "vat_rate": 14,
+      "expect": "posted",
+      "subject": "Invoice DP-881 from Delta Packaging",
+      "sent": "2026-12-21T08:05:00+02:00"
+    },
+    {
+      "key": "04-nile-office-duplicate",
+      "vendor": "Nile Office Supplies",
+      "invoice_no": "NOS-2026-0142",
+      "invoice_date": "2026-12-18",
+      "total": "10,374.00",
+      "vat_rate": 14,
+      "expect": "duplicate",
+      "subject": "Invoice NOS-2026-0142 from Nile Office Supplies",
+      "sent": "2026-12-22T10:30:00+02:00"
+    },
+    {
+      "key": "05-alnour-unknown-vendor",
+      "vendor": "Al Nour Trading",
+      "invoice_no": "ANT-2026-77",
+      "invoice_date": "2026-12-23",
+      "total": "25,080.00",
+      "vat_rate": 14,
+      "expect": "posted_with_exception",
+      "subject": "Invoice ANT-2026-77 from Al Nour Trading",
+      "sent": "2026-12-23T14:22:00+02:00"
+    },
+    {
+      "key": "06-sinai-arithmetic",
+      "vendor": "Sinai Logistics",
+      "invoice_no": "SL-5590",
+      "invoice_date": "2026-12-24",
+      "total": "20,700.00",
+      "vat_rate": 14,
+      "expect": "held_arithmetic",
+      "subject": "Invoice SL-5590 from Sinai Logistics",
+      "sent": "2026-12-24T16:48:00+02:00"
+    },
+    {
+      "key": "07-cairo-tech-wrong-vat",
+      "vendor": "Cairo Tech Distribution",
+      "invoice_no": "CTD-4500",
+      "invoice_date": "2026-12-26",
+      "total": "5,500.00",
+      "vat_rate": 10,
+      "expect": "posted_with_exception",
+      "subject": "Invoice CTD-4500 from Cairo Tech Distribution",
+      "sent": "2026-12-26T09:55:00+02:00"
+    },
+    {
+      "key": "08-gulf-paper-lines-mismatch",
+      "vendor": "Gulf Paper",
+      "invoice_no": "GP-300",
+      "invoice_date": "2026-12-27",
+      "total": "10,830.00",
+      "vat_rate": 14,
+      "expect": "posted_with_exception",
+      "subject": "Invoice GP-300 from Gulf Paper",
+      "sent": "2026-12-27T12:10:00+02:00"
+    }
+  ]
+}

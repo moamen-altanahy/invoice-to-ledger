@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatoura - an invoice inbox that posts itself | Moamen Altanahy</title>
+<meta name="description" content="An invoice arrives by email, gets parsed, checked, written to a sheet and posted as a double-entry journal - with every problem named instead of silently accepted.">
+<meta property="og:title" content="Fatoura - an invoice inbox that posts itself">
+<meta property="og:description" content="Email in, checked invoice out: sheet row, double-entry journal, and every exception explained.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/">Fatoura <span class="sub">فاتورة</span></a>
+    <nav class="nav">
+      <a href="#inbox" data-t="nav_inbox">Inbox</a>
+      <a href="#sheet" data-t="nav_sheet">Sheet</a>
+      <a href="#ledger" data-t="nav_ledger">Ledger</a>
+      <a href="#exceptions" data-t="nav_exc">Exceptions</a>
+      <a href="/case-study" data-t="nav_case">Case study</a>
+      <a href="/docs" target="_blank" rel="noopener">API</a>
+      <button id="lang" class="lang" type="button">العربية</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kick" data-t="kick">Invoice inbox automation</p>
+    <h1 data-t="h1">An invoice arrives by email. It is parsed, checked, written to a sheet and posted to the books.</h1>
+    <p class="lede" data-t="lede">Eight real invoice emails are replayed through the same code that runs in production. Four of them carry a problem on purpose: a duplicate, an unknown vendor, arithmetic that does not add up, and a VAT rate that is not 14%. The problem is named, and the document is held instead of posted.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="inbox" class="panel">
+    <div class="panel-head">
+      <h2 data-t="inbox_h">The inbox</h2>
+      <p class="muted" data-t="inbox_p">Click an email to send it through the pipeline again. Duplicates are refused by the fingerprint, not by a person noticing.</p>
+    </div>
+    <div class="inbox-grid">
+      <ul class="mail-list" id="mail-list"></ul>
+      <div class="result" id="result">
+        <p class="muted empty" data-t="empty">Pick an email on the left, or upload an invoice of your own below.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2 data-t="upload_h">Send your own invoice through it</h2>
+      <p class="muted" data-t="upload_p">A PDF, a .eml file, or plain invoice text. It goes through the identical parser, checks and ledger.</p>
+    </div>
+    <div class="upload-row">
+      <label class="file">
+        <input type="file" id="file" accept=".pdf,.eml,.txt">
+        <span data-t="choose">Choose a file</span>
+      </label>
+      <span class="muted" id="file-name" data-t="nofile">no file chosen</span>
+    </div>
+    <details class="paste">
+      <summary data-t="paste_sum">or paste invoice text</summary>
+      <textarea id="paste" rows="7" placeholder="Vendor: Nile Office Supplies
+Invoice No: NOS-2026-9999
+Invoice Date: 2026-12-29
+Subtotal: 1,000.00
+VAT 14%: 140.00
+Total: 1,140.00"></textarea>
+      <button class="btn" id="send-text" type="button" data-t="send">Send it through</button>
+    </details>
+  </section>
+
+  <section id="sheet" class="panel">
+    <div class="panel-head">
+      <h2 data-t="sheet_h">The sheet</h2>
+      <p class="muted" data-t="sheet_p">One row per invoice, in the shape a spreadsheet expects. <a href="/api/sheet?format=csv">Download the CSV</a> and it opens in Excel or imports straight into Google Sheets.</p>
+    </div>
+    <div class="table-scroll"><table id="sheet-table"></table></div>
+  </section>
+
+  <section id="ledger" class="panel">
+    <div class="panel-head">
+      <h2 data-t="ledger_h">The ledger</h2>
+      <p class="muted" id="ledger-note" data-t="ledger_p">Double entry, in piastres. Every posted invoice is one journal entry with three lines.</p>
+    </div>
+    <div class="table-scroll"><table id="ledger-table"></table></div>
+  </section>
+
+  <section id="exceptions" class="panel">
+    <div class="panel-head">
+      <h2 data-t="exc_h">Exceptions</h2>
+      <p class="muted" data-t="exc_p">What the pipeline refused to accept silently, and why.</p>
+    </div>
+    <ul class="exc-list" id="exc-list"></ul>
+  </section>
+
+  <section id="runs" class="panel">
+    <div class="panel-head">
+      <h2 data-t="runs_h">Runs</h2>
+      <p class="muted" data-t="runs_p">Every email that came in, what happened to it, and when.</p>
+    </div>
+    <div class="table-scroll"><table id="runs-table"></table></div>
+  </section>
+
+  <section class="panel honest">
+    <h2 data-t="honest_h">What is real here, and what is not</h2>
+    <ul>
+      <li data-t="honest_1">The invoices are invented, and so are the vendors. The eight emails are real .eml files with real PDF attachments, built by the script in this repo.</li>
+      <li data-t="honest_2">The parser, the checks, the sheet and the ledger are the production code, running against a hosted PostgreSQL database.</li>
+      <li data-t="honest_3">The inbox side is an IMAP poller (or any mail provider's webhook) posting to <code>/api/ingest/upload</code>. The demo replays files instead of reading a live mailbox, so no real mail account is involved.</li>
+      <li data-t="honest_4">The ledger is a working double-entry book, not a full accounting system: no period close, no bank reconciliation, no multi-currency. It is the piece that proves the automation posts correctly.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><span data-t="foot_built">Built by</span> Moamen Altanahy · <a href="https://github.com/moamen-altanahy/invoice-to-ledger">GitHub</a> · <a href="/docs">API</a> · <a href="/case-study">Case study</a></p>
+  </div>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
