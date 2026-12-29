@@ -6,6 +6,7 @@ import time
 
 from fastapi import FastAPI, HTTPException, Request, UploadFile, File
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse, Response
+from fastapi.staticfiles import StaticFiles
 
 from . import service
 from .db import using_postgres
@@ -193,6 +194,9 @@ def invoice(invoice_id: str):
 def vendors():
     ensure_seeded()
     return {"vendors": service.list_vendors()}
+
+
+app.mount("/static", StaticFiles(directory=os.path.join(PUBLIC, "static")), name="static")
 
 
 @app.get("/")
