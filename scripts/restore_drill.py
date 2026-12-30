@@ -59,6 +59,15 @@ def main() -> int:
     before = counts(SOURCE)
 
     run(["pg_dump", "--no-owner", "--no-privileges", "-f", DUMP, SOURCE])
+    # The runner's pg_dump can be newer than the PostgreSQL 16 server it dumps
+    # from, and a newer client writes settings the older server rejects. Drop
+    # only those settings; every table and row stays.
+    with open(DUMP, encoding="utf-8") as fh:
+        lines = fh.readlines()
+    kept = [ln for ln in lines if "transaction_timeout" not in ln]
+    if len(kept) != len(lines):
+        with open(DUMP, "w", encoding="utf-8") as fh:
+            fh.writelines(kept)
     restored_url = SOURCE.rsplit("/", 1)[0] + "/" + RESTORED_NAME
     run(["psql", ADMIN, "-q", "-c", "drop database if exists %s" % RESTORED_NAME])
     run(["psql", ADMIN, "-q", "-c", "create database %s" % RESTORED_NAME])
