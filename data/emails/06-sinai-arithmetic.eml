@@ -3,9 +3,9 @@ From: Sinai Logistics <billing@sinailogistics.example>
 To: accounts@moamen-demo.example
 Date: Thu, 24 Dec 2026 16:48:00 +0200
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============5254640493405212290=="
+Content-Type: multipart/mixed; boundary="===============7394075910860163459=="
 
---===============5254640493405212290==
+--===============7394075910860163459==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -16,7 +16,7 @@ Please find attached invoice SL-5590 dated 2026-12-24 for EGP 20,700.00.
 Regards,
 Sinai Logistics
 
---===============5254640493405212290==
+--===============7394075910860163459==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="SL-5590.pdf"
@@ -60,4 +60,4 @@ YjkzPjxmNDdjOWIzMjgzYjA5YzA3NTIzNDhmMDQ2MTYwMWI5Mz5dCiUgUmVwb3J0TGFiIGdlbmVy
 YXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChodHRwOi8vd3d3LnJlcG9ydGxhYi5jb20pCgov
 SW5mbyA3IDAgUgovUm9vdCA2IDAgUgovU2l6ZSAxMAo+PgpzdGFydHhyZWYKMTY4MQolJUVPRgo=
 
---===============5254640493405212290==--
+--===============7394075910860163459==--

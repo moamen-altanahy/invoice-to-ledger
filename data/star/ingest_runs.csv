@@ -1,0 +1,9 @@
+id,started_at,source,source_ref,subject,status,detail,invoice_id
+run_ec4ed8b9072943d8,2026-12-31T20:18:51+00:00,sample-inbox,01-nile-office-clean.eml,Invoice NOS-2026-0142 from Nile Office Supplies,posted,posted to the sheet and the ledger,inv_a110b878a4cd4684
+run_ebef50011e354b37,2026-12-31T20:18:51+00:00,sample-inbox,02-cairo-tech-clean.eml,Invoice CTD-4471 from Cairo Tech Distribution,posted,posted to the sheet and the ledger,inv_f3a8a1242121480f
+run_daec556fe450485a,2026-12-31T20:18:51+00:00,sample-inbox,03-delta-packaging-clean.eml,Invoice DP-881 from Delta Packaging,posted,posted to the sheet and the ledger,inv_3a01f84e7f104921
+run_4de6ce4440534b8a,2026-12-31T20:18:51+00:00,sample-inbox,04-nile-office-duplicate.eml,Invoice NOS-2026-0142 from Nile Office Supplies,duplicate,duplicate of invoice NOS-2026-0142,inv_a110b878a4cd4684
+run_801517eab0e14383,2026-12-31T20:18:51+00:00,sample-inbox,05-alnour-unknown-vendor.eml,Invoice ANT-2026-77 from Al Nour Trading,posted,posted to the sheet and the ledger,inv_8d19accd6d054c27
+run_152a07f58bd64933,2026-12-31T20:18:51+00:00,sample-inbox,06-sinai-arithmetic.eml,Invoice SL-5590 from Sinai Logistics,held,held: the invoice does not add up,inv_c33d2bedb894420b
+run_4338ff5e25e5412f,2026-12-31T20:18:51+00:00,sample-inbox,07-cairo-tech-wrong-vat.eml,Invoice CTD-4500 from Cairo Tech Distribution,posted,posted to the sheet and the ledger,inv_98bab8bfa4d14686
+run_ff34e7715be04919,2026-12-31T20:18:51+00:00,sample-inbox,08-gulf-paper-lines-mismatch.eml,Invoice GP-300 from Gulf Paper,posted,posted to the sheet and the ledger,inv_e30e10ffb26e4061

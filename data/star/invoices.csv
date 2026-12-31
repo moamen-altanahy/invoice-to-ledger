@@ -1,0 +1,8 @@
+id,vendor,vendor_tax_id,invoice_no,invoice_date,currency,net_cents,vat_cents,vat_rate,total_cents,source,source_ref,received_at,status,fingerprint
+inv_a110b878a4cd4684,Nile Office Supplies,234-567-890,NOS-2026-0142,2026-12-18,EGP,910000,127400,14.0,1037400,sample-inbox,01-nile-office-clean.eml,2026-12-31T20:18:51+00:00,posted,97d75c830fbc56e4a5d9857ae43e68c7d5766601
+inv_f3a8a1242121480f,Cairo Tech Distribution,311-204-778,CTD-4471,2026-12-20,EGP,4610000,645400,14.0,5255400,sample-inbox,02-cairo-tech-clean.eml,2026-12-31T20:18:51+00:00,posted,fe2d643f8622958b2cf818f79d0f0ac9cf3788f7
+inv_3a01f84e7f104921,Delta Packaging,455-901-233,DP-881,2026-12-21,EGP,1500000,210000,14.0,1710000,sample-inbox,03-delta-packaging-clean.eml,2026-12-31T20:18:51+00:00,posted,f60992bfccb8926dcebf53978e115eeaf8a31602
+inv_8d19accd6d054c27,Al Nour Trading,771-330-088,ANT-2026-77,2026-12-23,EGP,2200000,308000,14.0,2508000,sample-inbox,05-alnour-unknown-vendor.eml,2026-12-31T20:18:51+00:00,posted,3536e872f07c17948874bc227a44ba178a8b553b
+inv_c33d2bedb894420b,Sinai Logistics,620-773-115,SL-5590,2026-12-24,EGP,1800000,252000,14.0,2070000,sample-inbox,06-sinai-arithmetic.eml,2026-12-31T20:18:51+00:00,held,6d198c40bc5e76cb47b9dec4b0893d2e97a74e9a
+inv_98bab8bfa4d14686,Cairo Tech Distribution,311-204-778,CTD-4500,2026-12-26,EGP,500000,50000,10.0,550000,sample-inbox,07-cairo-tech-wrong-vat.eml,2026-12-31T20:18:51+00:00,posted,4e1368a73e854b968d980cb429ab18ebfdcfa8b1
+inv_e30e10ffb26e4061,Gulf Paper,509-118-402,GP-300,2026-12-27,EGP,950000,133000,14.0,1083000,sample-inbox,08-gulf-paper-lines-mismatch.eml,2026-12-31T20:18:51+00:00,posted,1932049e3d5f34063d763b8af51ee1c2c6a72c78

@@ -1,0 +1,32 @@
+{
+  "slug": "invoice-to-ledger",
+  "title": {"en": "Fatoura: seven invoices from email to the ledger", "ar": "فاتورة: سبع فواتير من الإيميل للدفتر"},
+  "sub": {"en": "What the tool parsed and posted, from its own database: invoice value, the VAT on it, the vendors behind it and the exceptions it raised.", "ar": "اللي الأداة فكّته وترحّلته، من داتابيزها نفسها: قيمة الفاتورة، والضريبة، والموردين، والاستثناءات اللي رفعتها."},
+  "fact": "invoices.csv",
+  "measure": "total_cents",
+  "scale": 0.01,
+  "measure_label": {"en": "invoice total, EGP", "ar": "إجمالي الفاتورة، ج.م"},
+  "date_key": "invoice_date",
+  "series_by": "date",
+  "series_label": {"en": "invoice total by date", "ar": "إجمالي الفواتير بالتاريخ"},
+  "bars": {"dim": "vendor", "value": "total_cents", "top": 8},
+  "bars_label": {"en": "invoice total by vendor", "ar": "إجمالي الفواتير بالمورد"},
+  "slices": {"col": "source", "value": "total_cents"},
+  "slices_label": {"en": "where the invoice came from", "ar": "الفاتورة جت منين"},
+  "kpis": [
+    {"kind": "count", "of": "id", "label": {"en": "invoices", "ar": "فاتورة"}},
+    {"kind": "sum", "col": "total_cents", "label": {"en": "invoiced, EGP", "ar": "المفوتر، ج.م"}},
+    {"kind": "sum", "col": "vat_cents", "label": {"en": "VAT, EGP", "ar": "الضريبة، ج.م"}},
+    {"kind": "mean", "col": "total_cents", "label": {"en": "average invoice, EGP", "ar": "متوسط الفاتورة، ج.م"}},
+    {"kind": "count", "of": "vendor", "label": {"en": "vendors", "ar": "مورد"}}
+  ],
+  "table": {"cols": ["invoice_date", "vendor", "invoice_no", "currency", "total_cents"], "sort": "total_cents", "n": 8},
+  "labels": {
+    "invoice_date": {"en": "date", "ar": "التاريخ"},
+    "vendor": {"en": "vendor", "ar": "المورد"},
+    "invoice_no": {"en": "invoice", "ar": "الفاتورة"},
+    "currency": {"en": "currency", "ar": "العملة"},
+    "total_cents": {"en": "total, EGP", "ar": "الإجمالي، ج.م"}
+  },
+  "foot": {"en": "", "ar": ""}
+}
