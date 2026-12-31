@@ -3,9 +3,9 @@ From: Al Nour Trading <billing@alnourtrading.example>
 To: accounts@moamen-demo.example
 Date: Wed, 23 Dec 2026 14:22:00 +0200
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============5348427046715716771=="
+Content-Type: multipart/mixed; boundary="===============7272290987561210674=="
 
---===============5348427046715716771==
+--===============7272290987561210674==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -16,7 +16,7 @@ Please find attached invoice ANT-2026-77 dated 2026-12-23 for EGP 25,080.00.
 Regards,
 Al Nour Trading
 
---===============5348427046715716771==
+--===============7272290987561210674==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="ANT-2026-77.pdf"
@@ -61,4 +61,4 @@ ZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKGh0dHA6Ly93d3cucmVwb3J0bGFiLmNvbSkK
 Ci9JbmZvIDcgMCBSCi9Sb290IDYgMCBSCi9TaXplIDEwCj4+CnN0YXJ0eHJlZgoxNjgzCiUlRU9G
 Cg==
 
---===============5348427046715716771==--
+--===============7272290987561210674==--

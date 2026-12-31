@@ -1,0 +1,11 @@
+id,invoice_id,line_no,description,qty,unit_cents,line_total_cents
+line_373a10bf44a04319,inv_a110b878a4cd4684,1,A4 paper ream,40.0,8500,340000
+line_1c298ddca7894df7,inv_a110b878a4cd4684,2,Toner cartridge HP 26A,6.0,95000,570000
+line_a8ace77245ab47cc,inv_f3a8a1242121480f,1,Dell 24in monitor,3.0,1250000,3750000
+line_3374f3a7388443d8,inv_f3a8a1242121480f,2,USB-C dock,2.0,430000,860000
+line_3659907376dc4101,inv_3a01f84e7f104921,1,Carton 40x30x30,1200.0,1250,1500000
+line_1ec658b9ba134175,inv_8d19accd6d054c27,1,Cleaning supplies (bulk),1.0,2200000,2200000
+line_8b0a550427554527,inv_c33d2bedb894420b,1,Freight Cairo to Alexandria,1.0,1800000,1800000
+line_9fd24649f3c44557,inv_98bab8bfa4d14686,1,Network switch 24 port,1.0,500000,500000
+line_0bd67bd192a74cb9,inv_e30e10ffb26e4061,1,Roll paper 80cm,10.0,60000,600000
+line_b6b1056bc30c4bc7,inv_e30e10ffb26e4061,2,Roll paper 120cm,5.0,60000,300000

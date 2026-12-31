@@ -3,9 +3,9 @@ From: Nile Office Supplies <billing@nileofficesupplies.example>
 To: accounts@moamen-demo.example
 Date: Fri, 18 Dec 2026 09:12:00 +0200
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============2769386363192738782=="
+Content-Type: multipart/mixed; boundary="===============6135557455570824740=="
 
---===============2769386363192738782==
+--===============6135557455570824740==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -16,7 +16,7 @@ Please find attached invoice NOS-2026-0142 dated 2026-12-18 for EGP 10,374.00.
 Regards,
 Nile Office Supplies
 
---===============2769386363192738782==
+--===============6135557455570824740==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="NOS-2026-0142.pdf"
@@ -61,4 +61,4 @@ MjgzYjA5YzA3NTIzNDhmMDQ2MTYwMWI5Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9j
 dW1lbnQgLS0gZGlnZXN0IChodHRwOi8vd3d3LnJlcG9ydGxhYi5jb20pCgovSW5mbyA3IDAgUgov
 Um9vdCA2IDAgUgovU2l6ZSAxMAo+PgpzdGFydHhyZWYKMTcyNgolJUVPRgo=
 
---===============2769386363192738782==--
+--===============6135557455570824740==--

@@ -3,9 +3,9 @@ From: Gulf Paper <billing@gulfpaper.example>
 To: accounts@moamen-demo.example
 Date: Sun, 27 Dec 2026 12:10:00 +0200
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============4398594369605112342=="
+Content-Type: multipart/mixed; boundary="===============2973711275213636633=="
 
---===============4398594369605112342==
+--===============2973711275213636633==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -16,7 +16,7 @@ Please find attached invoice GP-300 dated 2026-12-27 for EGP 10,830.00.
 Regards,
 Gulf Paper
 
---===============4398594369605112342==
+--===============2973711275213636633==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="GP-300.pdf"
@@ -61,4 +61,4 @@ YiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAoaHR0cDovL3d3dy5yZXBvcnRsYWIu
 Y29tKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjE2ODgK
 JSVFT0YK
 
---===============4398594369605112342==--
+--===============2973711275213636633==--

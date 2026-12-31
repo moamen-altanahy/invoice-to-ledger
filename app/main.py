@@ -2,9 +2,11 @@
 import csv
 import io
 import os
+from pathlib import Path
 import time
 
 from fastapi import FastAPI, HTTPException, Request, UploadFile, File
+from fastapi.responses import HTMLResponse
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
@@ -197,6 +199,12 @@ def vendors():
 
 
 app.mount("/static", StaticFiles(directory=os.path.join(PUBLIC, "static")), name="static")
+
+
+@app.get("/dashboard", response_class=HTMLResponse)
+def dashboard():
+    """The dashboard built from the star export: one self-contained file, no CDN."""
+    return (Path(__file__).resolve().parent.parent / "dashboard" / "dashboard.html").read_text(encoding="utf-8")
 
 
 @app.get("/")

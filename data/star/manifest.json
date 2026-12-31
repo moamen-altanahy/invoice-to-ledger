@@ -1,0 +1,116 @@
+{
+  "exceptions": {
+    "source_table": "exceptions",
+    "rows": 5,
+    "columns": [
+      "id",
+      "invoice_id",
+      "kind",
+      "detail",
+      "created_at",
+      "resolved"
+    ]
+  },
+  "ingest_runs": {
+    "source_table": "ingest_runs",
+    "rows": 8,
+    "columns": [
+      "id",
+      "started_at",
+      "source",
+      "source_ref",
+      "subject",
+      "status",
+      "detail",
+      "invoice_id"
+    ]
+  },
+  "invoice_lines": {
+    "source_table": "invoice_lines",
+    "rows": 10,
+    "columns": [
+      "id",
+      "invoice_id",
+      "line_no",
+      "description",
+      "qty",
+      "unit_cents",
+      "line_total_cents"
+    ]
+  },
+  "invoices": {
+    "source_table": "invoices",
+    "rows": 7,
+    "columns": [
+      "id",
+      "vendor",
+      "vendor_tax_id",
+      "invoice_no",
+      "invoice_date",
+      "currency",
+      "net_cents",
+      "vat_cents",
+      "vat_rate",
+      "total_cents",
+      "source",
+      "source_ref",
+      "received_at",
+      "status",
+      "fingerprint"
+    ]
+  },
+  "journal_entries": {
+    "source_table": "journal_entries",
+    "rows": 6,
+    "columns": [
+      "id",
+      "entry_no",
+      "entry_date",
+      "memo",
+      "invoice_id",
+      "created_at"
+    ]
+  },
+  "journal_lines": {
+    "source_table": "journal_lines",
+    "rows": 18,
+    "columns": [
+      "id",
+      "entry_id",
+      "account_code",
+      "account_name",
+      "debit_cents",
+      "credit_cents"
+    ]
+  },
+  "sheet_rows": {
+    "source_table": "sheet_rows",
+    "rows": 7,
+    "columns": [
+      "id",
+      "invoice_id",
+      "row_no",
+      "entry_date",
+      "vendor",
+      "invoice_no",
+      "net_cents",
+      "vat_cents",
+      "total_cents",
+      "account_code",
+      "status",
+      "created_at"
+    ]
+  },
+  "dim_vendors": {
+    "source_table": "vendors",
+    "rows": 5,
+    "columns": [
+      "id",
+      "name",
+      "name_key",
+      "tax_id",
+      "account_code",
+      "created_at"
+    ]
+  }
+}

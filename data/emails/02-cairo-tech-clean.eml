@@ -3,9 +3,9 @@ From: Cairo Tech Distribution <billing@cairotechdistribution.example>
 To: accounts@moamen-demo.example
 Date: Sun, 20 Dec 2026 11:40:00 +0200
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============3394772922976660684=="
+Content-Type: multipart/mixed; boundary="===============6749726133850393532=="
 
---===============3394772922976660684==
+--===============6749726133850393532==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -16,7 +16,7 @@ Please find attached invoice CTD-4471 dated 2026-12-20 for EGP 52,554.00.
 Regards,
 Cairo Tech Distribution
 
---===============3394772922976660684==
+--===============6749726133850393532==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="CTD-4471.pdf"
@@ -61,4 +61,4 @@ NzUyMzQ4ZjA0NjE2MDFiOTM+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0t
 IGRpZ2VzdCAoaHR0cDovL3d3dy5yZXBvcnRsYWIuY29tKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAw
 IFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjE3MTgKJSVFT0YK
 
---===============3394772922976660684==--
+--===============6749726133850393532==--

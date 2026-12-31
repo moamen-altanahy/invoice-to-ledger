@@ -1,0 +1,7 @@
+id,entry_no,entry_date,memo,invoice_id,created_at
+je_cd53aaadc0424ff2,JE-2026-0001,2026-12-18,Nile Office Supplies invoice NOS-2026-0142,inv_a110b878a4cd4684,2026-12-31T20:18:51+00:00
+je_576d9bde13224a4a,JE-2026-0002,2026-12-20,Cairo Tech Distribution invoice CTD-4471,inv_f3a8a1242121480f,2026-12-31T20:18:51+00:00
+je_2897110ed7b2423d,JE-2026-0003,2026-12-21,Delta Packaging invoice DP-881,inv_3a01f84e7f104921,2026-12-31T20:18:51+00:00
+je_1d82fa8480d247e6,JE-2026-0004,2026-12-23,Al Nour Trading invoice ANT-2026-77,inv_8d19accd6d054c27,2026-12-31T20:18:51+00:00
+je_7ec1e43d36034893,JE-2026-0005,2026-12-26,Cairo Tech Distribution invoice CTD-4500,inv_98bab8bfa4d14686,2026-12-31T20:18:51+00:00
+je_3a2312eb229c44ac,JE-2026-0006,2026-12-27,Gulf Paper invoice GP-300,inv_e30e10ffb26e4061,2026-12-31T20:18:51+00:00

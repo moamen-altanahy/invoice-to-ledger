@@ -1,0 +1,19 @@
+id,entry_id,account_code,account_name,debit_cents,credit_cents
+jl_571f73ebbcc143ef,je_cd53aaadc0424ff2,5300,Paper and printing,910000,0
+jl_a05c2f736c3b4ccf,je_cd53aaadc0424ff2,1300,VAT input (recoverable),127400,0
+jl_805462c37c584b72,je_cd53aaadc0424ff2,2000,Accounts payable,0,1037400
+jl_e49c57dd840a4a82,je_576d9bde13224a4a,5100,IT equipment,4610000,0
+jl_9d1f09276fc54c7a,je_576d9bde13224a4a,1300,VAT input (recoverable),645400,0
+jl_0c28afad2fa64a0a,je_576d9bde13224a4a,2000,Accounts payable,0,5255400
+jl_60491bfb35314293,je_2897110ed7b2423d,5200,Packaging,1500000,0
+jl_f4990f6d111d4bda,je_2897110ed7b2423d,1300,VAT input (recoverable),210000,0
+jl_4418ff0ec68949b6,je_2897110ed7b2423d,2000,Accounts payable,0,1710000
+jl_064a8a253f764c51,je_1d82fa8480d247e6,5000,Purchases - general,2200000,0
+jl_aaa36aa05e7e42de,je_1d82fa8480d247e6,1300,VAT input (recoverable),308000,0
+jl_1fc0f523e9a64cb0,je_1d82fa8480d247e6,2000,Accounts payable,0,2508000
+jl_552ebdc848d14e35,je_7ec1e43d36034893,5100,IT equipment,500000,0
+jl_06fb7bb29dd14dc0,je_7ec1e43d36034893,1300,VAT input (recoverable),50000,0
+jl_64716ff060504c3a,je_7ec1e43d36034893,2000,Accounts payable,0,550000
+jl_5830db5b5f7b4578,je_3a2312eb229c44ac,5300,Paper and printing,950000,0
+jl_95121771ff924c2a,je_3a2312eb229c44ac,1300,VAT input (recoverable),133000,0
+jl_cdc844e7bd064347,je_3a2312eb229c44ac,2000,Accounts payable,0,1083000

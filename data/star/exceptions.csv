@@ -1,0 +1,6 @@
+id,invoice_id,kind,detail,created_at,resolved
+exc_7aa69a60b9b343f7,inv_a110b878a4cd4684,duplicate,Nile Office Supplies invoice NOS-2026-0142 was already received on 2026-12-31; this email was not posted again,2026-12-31T20:18:51+00:00,0
+exc_b0c354c1318644cd,inv_8d19accd6d054c27,vendor_known,"Al Nour Trading is not in the vendor list, so it posts to general purchases and needs a decision",2026-12-31T20:18:51+00:00,0
+exc_e592dcce8352454c,inv_c33d2bedb894420b,arithmetic,"net 18,000.00 + VAT 2,520.00 = 20,520.00, invoice states 20,700.00",2026-12-31T20:18:51+00:00,0
+exc_f1d8d32d529c44b5,inv_98bab8bfa4d14686,vat_rate,"VAT is 10.0%, the standard rate is 14%",2026-12-31T20:18:51+00:00,0
+exc_fb8de2f6d8114963,inv_e30e10ffb26e4061,lines_add_up,"the 2 lines total 9,000.00, the invoice states a net of 9,500.00",2026-12-31T20:18:51+00:00,0
